@@ -6,7 +6,7 @@ Repository Aplikasi Mobile: [WapaTzy/0115_LabGear](https://github.com/WapaTzy/01
 ---
 
 ## 1. Identitas Mahasiswa & Proyek
-- **Nama Mahasiswa:** `<Nama Lengkap Mahasiswa>`
+- **Nama Mahasiswa:** `Muhammad Wafa Rozanu`
 - **NIM:** `20240140115`
 - **Program Studi:** Teknologi Informasi — Universitas Muhammadiyah Yogyakarta (UMY)
 
