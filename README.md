@@ -64,9 +64,6 @@ Berikut adalah linimasa pengembangan REST API **0115_API_LabGear** dari Pertemua
 ### 📅 Pertemuan 15–16 (28 Desember 2026) — Transaksi Peminjaman, Bukti Foto & Seed Data UMY
 - **Transaksi Stok Atomik & Seed Data:** Mengimplementasikan endpoint peminjaman (`src/routes/loans.js`) dengan upload foto bukti pengembalian via `multer`, kewajiban status `MENUNGGU_VERIFIKASI` sebelum tiket diselesaikan menjadi `SELESAI` oleh Laboran, transaksi SQL `FOR UPDATE` untuk menjaga konsistensi stok, serta `src/seed.js` berisi 6 lab TI dan 12 peralatan praktikum Informatika UMY.
 
-*(Catatan: Tambahkan short hash commit dari `git log --oneline` di belakang judul tiap poin jika diperlukan untuk pelaporan akhir).*
-
----
 
 ## 5. Cara Menjalankan di VS Code
 1. Import file `database/labgear_schema.sql` ke MySQL (XAMPP / Laragon / MySQL Workbench).
